@@ -8,7 +8,7 @@
 
 Generate QR codes and PDF417 barcodes, then render them as PNG bytes or SVG documents.
 
-[Documentation](https://raxos.dev/barcode/) | [Packagist](https://packagist.org/packages/raxos/barcode) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/barcode/) | [Packagist](https://packagist.org/packages/raxos/barcode) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - QR error correction levels L, M, Q and H.
 - PDF417 column and security-level configuration, with payload capacity checks.
@@ -53,13 +53,13 @@ Render methods return strings. Write them to a file or serve them with the match
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=barcode
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
